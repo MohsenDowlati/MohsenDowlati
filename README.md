@@ -1,7 +1,7 @@
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
 </div>
-<h2 data-importer="text" align="left"> <img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif?1588315024" width="30" /> Hi!  My name is Mohsen</h2>
+<h1 data-importer="text" align="left"> <img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif?1588315024" width="30" /> Hi!  My name is Mohsen</h1>
 <h2> I love <img src="cat-typing.gif" width="50" height="50" alt="Cat Typing" style="vertical-align: middle;"> and <img src="ghost.gif" width="60" height="60" alt="Ghost" style="vertical-align: middle;"> </h2>
 
 
