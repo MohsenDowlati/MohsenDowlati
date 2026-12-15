@@ -160,6 +160,18 @@ Por cierto, estoy aprendiendo español tambien.
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h4>🏛️ <a href="https://github.com/MohsenDowlati/lexicographer">Lexicographer</a></h4>
+      <p>A Rust compiler that’s still half-baked and refuses to be humbled. It can’t generate assembly or take over the world yet, but it’ll gleefully rip your math apart, flex the tokens, air out the AST, and spit out an answer while it waits for a proper backend.</p>
+      <code>Rust</code> <code>Compiler</code> <code>Stay tuned</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📶 <a href="https://github.com/MohsenDowlati/telecom-alarm-engine">Telecom Alarm</a></h4>
+      <p>Stress-testing distributed chaos in Go with no vendor lock-in. Throw cursed duplicate and out-of-sequence telemetry at it via HTTP/UDP, check Postgres to see who caught the L, and let Grafana flex the live receipts.</p>
+      <code>Go</code> <code>Telecom</code> <code>Monitoring</code>
+    </td>
+  </tr>
+  <tr>
   <td width="50%" valign="top">
     <h4>⚽ <a href="https://github.com/MohsenDowlati/ucl-predictor">UCL Predictor</a></h4>
     <p>Chasing losses on dodgy accumulator slips is pure delulu, so I built a live ML pipeline that actually does the math.</p>
